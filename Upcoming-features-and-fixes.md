@@ -1,4 +1,3 @@
-# Upcoming features and fixes
 
 ## sublimeless_zk-pre-0.7
 
