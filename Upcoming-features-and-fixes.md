@@ -3,6 +3,7 @@
 
 * Unicode styling fixes
 * **GOTO open tab / heading**
+* C64 Color Scheme 😎 
 * #39 Find in files finds all files that contain all the search terms entered, in any order (AND search)
 * #42 seconds_in_ids = true by default
 * #40 hint about windows 10 more prominently
