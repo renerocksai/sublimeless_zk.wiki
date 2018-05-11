@@ -4,14 +4,10 @@
 ![about](https://user-images.githubusercontent.com/30892199/39946430-6d1a819e-556e-11e8-9126-62056d7dc3bc.png)
 
 * Unicode styling fixes
-
+* #37 session restore
 * **GOTO open tab / heading**
 
 ![demo_goto_480](https://user-images.githubusercontent.com/30892199/39727737-2ac96b06-5254-11e8-965e-b93ad1156a0e.gif)
-
-* C64 Color Scheme 😎 
-
-![c64](https://user-images.githubusercontent.com/30892199/39946199-93733e86-556d-11e8-96e3-af2761ed8641.png)
 
 * #39 Find in files finds all files that contain all the search terms entered, in any order (AND search)
 * #45 allow to search for quoted (fixed) strings
@@ -31,6 +27,10 @@
 * #58  themes multiple fonts!!!
 
 ![multi-fonts](https://user-images.githubusercontent.com/30892199/39946122-3fea61ae-556d-11e8-84d5-6e7438f0b96e.png)
+
+* C64 Color Scheme 😎 
+
+![c64](https://user-images.githubusercontent.com/30892199/39946199-93733e86-556d-11e8-96e3-af2761ed8641.png)
 
 * #55 list of all un-referenced notes    
 * #60 saved searches improvements
