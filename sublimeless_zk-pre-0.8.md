@@ -23,8 +23,15 @@
 ```
 
 * list recently viewed notes #66
+    * Sometimes you want some sort of "browse history", to see what notes you have viewed or modified recently. Well, there's a command for that:
 
-Example:
+        * View > Show recently viewed notes
+        * "Show recently viewed notes" from the command palette
+        * Press <kbd>alt/option</kbd> + <kbd>shift</kbd> <kbd>ctrl/cmd</kbd> + <kbd>H</kbd>
+        * Click on the saved search `View History : =view_history(){sortby: history}`
+
+        * It produces an overview of your history in the search results like this:
+
 
 ```markdown
 # Recently Opened Notes
