@@ -28,7 +28,9 @@
         * View > Show recently viewed notes
         * "Show recently viewed notes" from the command palette
         * Press <kbd>alt/option</kbd> + <kbd>shift</kbd> <kbd>ctrl/cmd</kbd> + <kbd>H</kbd>
-        * Click on the saved search `View History : =view_history(){sortby: history}`
+        * Click on the saved search 
+            * **insert this into your saved searches:**
+            * `View History : =view_history(){sortby: history}`
 
         * It produces an overview of your history in the search results like this:
 
