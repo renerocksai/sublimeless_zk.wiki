@@ -41,10 +41,10 @@
 * [[201804141018]] Welcome
 * [[201804250052]] Creating a Link
 * [[201804250048]] Working with Notes
-* [[201804250059]] Working with Tags
-* [[201804250100]] Advanced Tag Search
 
 ## Last 24 hours
+* [[201804250059]] Working with Tags
+* [[201804250100]] Advanced Tag Search
 
 ## Last 7 days
 
