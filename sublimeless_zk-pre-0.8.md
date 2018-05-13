@@ -1,5 +1,8 @@
 ## New features:
 
+* Re-organized the README
+    * jump straight into usage
+    * configuration at the bottom, to not scare off novice users
 * #64 : instant theme switching
     * when switching
     * after editing current theme
