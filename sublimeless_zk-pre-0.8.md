@@ -14,8 +14,13 @@
 * more strict about indented code blocks and fenced code blocks: 
     * they require an empty line before them
     * for convenience, the empty line may contain whitespace
-    * this enables list continuations
-      such as in this bulleted list item
+    * this enables list continuations:
+
+```markdown
+    * such as in this bulleted list 
+      item continued on next line
+    * second item
+```
 
 * list recently viewed notes #66
 
