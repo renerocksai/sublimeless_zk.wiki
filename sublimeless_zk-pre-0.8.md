@@ -51,4 +51,5 @@
 ## Last 30 days
 ```
 
+* #73 Show referencing notes... no path in title
 
