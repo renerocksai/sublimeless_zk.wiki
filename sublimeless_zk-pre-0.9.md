@@ -6,3 +6,5 @@
 * fix #76 : an irregular filename crashes slzk in refcount search
 * fix #78 : app doesn't start if recent file removed from disk
 * fix #79 : show note counts in search results
+* fix #77 : find in files: prefill with selected text
+
