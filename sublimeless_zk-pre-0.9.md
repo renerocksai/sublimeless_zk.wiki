@@ -12,3 +12,4 @@
     * !!negation, also for !!""fixed strings!!""
     * free standing !! like here are ambiguous and removed
     * !! are always safe in the middle or at the end of a word/fixed string.
+* fix #85 : Deleting the file sublimeless_zk-state.json prevents slzk from starting #83
