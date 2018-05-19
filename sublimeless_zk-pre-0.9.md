@@ -39,3 +39,8 @@ Example Settings:
     "ui.notepanel.font.size": 14,
 ``` 
 
+* fixed #88 : make hyperlinks clickable
+    * cool for viewing external images
+    * cool for clicking on links to web-sites
+    * cool to open links to other apps like DevonThink or The Archive
+        * example: `x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0`
