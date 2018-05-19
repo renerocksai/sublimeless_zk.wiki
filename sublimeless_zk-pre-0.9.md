@@ -14,3 +14,4 @@
     * !! are always safe in the middle or at the end of a word/fixed string.
 * fix #83 : Deleting the file sublimeless_zk-state.json prevents slzk from starting
 * fix #85 : auto-save only if file has changed (play nicely with sublime_zk in parallel)
+* fixed: option+↑ and option+↓ move the cursor by paragraph, which is the usual key binding. 
