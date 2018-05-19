@@ -15,3 +15,16 @@
 * fix #83 : Deleting the file sublimeless_zk-state.json prevents slzk from starting
 * fix #85 : auto-save only if file has changed (play nicely with sublime_zk in parallel)
 * fixed: option+↑ and option+↓ move the cursor by paragraph, which is the usual key binding. 
+* fixed #86 : make ui fonts customizable. 
+Example Settings:
+
+```json   
+    "ui.font.face": "Arial",
+    "ui.font.size": 14,
+    "ui.tabs.font.face": "Arial",
+    "ui.tabs.font.size": 14,
+    "ui.statusbar.font.face": "Arial",
+    "ui.statusbar.font.size": 14,
+    "ui.editorinfo.font.face": "Arial",
+    "ui.editorinfo.font.size": 14,
+``` 
