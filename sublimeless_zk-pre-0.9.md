@@ -6,5 +6,9 @@
 * fix #76 : an irregular filename crashes slzk in refcount search
 * fix #78 : app doesn't start if recent file removed from disk
 * fix #79 : show note counts in search results
-* fix #77 : find in files: prefill with selected text
-
+* fix #77 : find-in-files: pre-fill with selected text
+* see #45 : improved find-in-files, supports
+    * ""fixed strings containing blanks, using double quotes""
+    * !!negation, also for !!""fixed strings!!""
+    * free standing !! like here are ambiguous and removed
+    * !! are always safe in the middle or at the end of a word/fixed string.
