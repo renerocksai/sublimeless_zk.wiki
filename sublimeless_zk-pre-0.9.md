@@ -16,6 +16,8 @@
 * fix #85 : auto-save only if file has changed (play nicely with sublime_zk in parallel)
 * fixed: option+↑ and option+↓ move the cursor by paragraph, which is the usual key binding. 
 * fixed #86 : make ui fonts customizable. 
+    * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
+
 Example Settings:
 
 ```json   
@@ -28,4 +30,3 @@ Example Settings:
     "ui.editorinfo.font.face": "Arial",
     "ui.editorinfo.font.size": 14,
 ``` 
-    * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
