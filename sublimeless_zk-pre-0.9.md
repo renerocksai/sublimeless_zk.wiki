@@ -15,8 +15,14 @@
 * fix #83 : Deleting the file sublimeless_zk-state.json prevents slzk from starting
 * fix #85 : auto-save only if file has changed (play nicely with sublime_zk in parallel)
 * fixed: option+↑ and option+↓ move the cursor by paragraph, which is the usual key binding. 
+* fix #87: open files panel
+    * this panel is hidden by default. You can show it by: 
+    * Menu: View > Toggle Open Files Panel
+    * Keyboard Shortcut <kbd>ctrl/cmd</kbd> + <kbd>alt/opt</kbd> + <kbd>K</kbd>
+    * Command Palette (described later): "Toggle Open Files Panel"
 * fixed #86 : make ui fonts customizable. 
     * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
+    * `ui.notepanel` is the new open files panel
 
 Example Settings:
 
@@ -29,4 +35,7 @@ Example Settings:
     "ui.statusbar.font.size": 14,
     "ui.editorinfo.font.face": "Arial",
     "ui.editorinfo.font.size": 14,
+    "ui.notepanel.font.face": "Arial",
+    "ui.notepanel.font.size": 14,
 ``` 
+
