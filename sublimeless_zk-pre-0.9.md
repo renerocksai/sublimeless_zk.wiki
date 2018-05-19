@@ -28,3 +28,4 @@ Example Settings:
     "ui.editorinfo.font.face": "Arial",
     "ui.editorinfo.font.size": 14,
 ``` 
+    * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
