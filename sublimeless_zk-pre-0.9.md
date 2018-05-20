@@ -18,7 +18,7 @@
 * fix #87: open files panel
     * this panel is hidden by default. You can show it by: 
     * Menu: View > Toggle Open Files Panel
-    * Keyboard Shortcut <kbd>ctrl/cmd</kbd> + <kbd>alt/opt</kbd> + <kbd>K</kbd>
+    * Keyboard Shortcut <kbd>shift</kbd> + <kbd>alt/opt</kbd> + <kbd>K</kbd>
     * Command Palette (described later): "Toggle Open Files Panel"
 * fixed #86 : make ui fonts customizable. 
     * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
