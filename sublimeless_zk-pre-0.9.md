@@ -49,3 +49,21 @@ Example Settings:
     * checks roughly every second
     * if you ignore re-loading, then changes will be ignored until you save the file
         * external changes after your save will trigger asking for re-load again
+* fixed #84 : malformatted note freezes the app
+    * list continuations have changed because of this, too:
+
+```markdown
+* item
+  continuation
+    * sub-item
+      continuation
+      
+      even with empty lines
+        * sub-sub-item
+            but be careful with the empty or continuation lines!
+            they must be indented at least up until the previous `*`
+            if not, you start a code block
+            this can be tricky with non-monospaced fonts
+    * sub-item 2
+
+```
