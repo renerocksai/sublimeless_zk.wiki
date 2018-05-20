@@ -19,7 +19,7 @@
     * this panel is hidden by default. You can show it by: 
     * Menu: View > Toggle Open Files Panel
     * Keyboard Shortcut <kbd>shift</kbd> + <kbd>alt/opt</kbd> + <kbd>K</kbd>
-    * Command Palette (described later): "Toggle Open Files Panel"
+    * Command Palette: "Toggle Open Files Panel"
 * fixed #86 : make ui fonts customizable. 
     * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
     * `ui.notepanel` is the new open files panel
