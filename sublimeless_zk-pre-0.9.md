@@ -46,3 +46,4 @@ Example Settings:
         * example: `x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0`
 * fixed #57 : Re-load file if changed on disk
     * Asks before doing so
+    * checks roughly every second
