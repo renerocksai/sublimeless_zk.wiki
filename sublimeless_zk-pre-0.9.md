@@ -41,16 +41,6 @@ Example Settings:
     "ui.notepanel.font.size": 14,
 ``` 
 
-* fixed #88 : make **hyperlinks clickable**
-    * cool for viewing external images
-    * cool for clicking on links to web-sites
-    * cool to open links to other apps like DevonThink or The Archive
-        * example: `[link to devon-think](x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0)`
-* fixed #57 : Re-load file if changed on disk
-    * Asks before doing so
-    * checks roughly every second
-    * if you ignore re-loading, then changes will be ignored until you save the file
-        * external changes after your save will trigger asking for re-load again
 * fixed #84 : malformatted note freezes the app
     * list continuations have changed because of this, too:
 
@@ -69,3 +59,14 @@ Example Settings:
     * sub-item 2
 
 ```
+
+* fixed #88 : make **hyperlinks clickable**
+    * cool for viewing external images
+    * cool for clicking on links to web-sites
+    * cool to open links to other apps like DevonThink or The Archive
+        * example: `[link to devon-think](x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0)`
+* fixed #57 : Re-load file if changed on disk
+    * Asks before doing so
+    * checks roughly every second
+    * if you ignore re-loading, then changes will be ignored until you save the file
+        * external changes after your save will trigger asking for re-load again
