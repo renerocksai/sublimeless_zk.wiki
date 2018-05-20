@@ -20,6 +20,7 @@
     * Menu: View > Toggle Open Files Panel
     * Keyboard Shortcut <kbd>shift</kbd> + <kbd>alt/opt</kbd> + <kbd>K</kbd>
     * Command Palette: "Toggle Open Files Panel"
+    * ![leftpanel](https://user-images.githubusercontent.com/30892199/40278335-a84e4a58-5c2f-11e8-813d-d5129ff1b1ef.png)
 * fixed #86 : make ui fonts customizable. 
     * `ui.editorinfo` is the information about auto-indent, etc, plus word- and line-counts
     * `ui.notepanel` is the new open files panel
