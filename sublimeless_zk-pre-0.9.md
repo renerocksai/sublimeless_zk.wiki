@@ -47,3 +47,5 @@ Example Settings:
 * fixed #57 : Re-load file if changed on disk
     * Asks before doing so
     * checks roughly every second
+    * if you ignore re-loading, then changes will be ignored until you save the file
+        * external changes after your save will trigger asking for re-load again
