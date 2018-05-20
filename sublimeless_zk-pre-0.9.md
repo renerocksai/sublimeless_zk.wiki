@@ -45,7 +45,7 @@ Example Settings:
     * cool for viewing external images
     * cool for clicking on links to web-sites
     * cool to open links to other apps like DevonThink or The Archive
-        * example: `x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0`
+        * example: `[link to devon-think](x-devonthink-item://3240FC0C-E669-461A-8814-2D078A619E77?page=0)`
 * fixed #57 : Re-load file if changed on disk
     * Asks before doing so
     * checks roughly every second
